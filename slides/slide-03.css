@@ -1,0 +1,97 @@
+/* Slide 3 pairs each discussion point with a small directional animation. */
+.incentives-slide .incentive-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 5vw;
+  margin: 20px 0 0;
+}
+.incentive-column { padding: 8px 16px 8px 0; }
+.incentive-column h2 {
+  font-size: clamp(1.3rem, 1.8vw, 1.9rem);
+  font-weight: 500;
+  letter-spacing: -.02em;
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.incentive-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 20px;
+}
+.incentive-points li { position: relative; padding: 3px 0 8px 25px; }
+.incentive-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mint);
+}
+.incentive-points h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1.1rem, 1.5vw, 1.55rem);
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--mint);
+}
+.incentive-points p {
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+  line-height: 1.5;
+  color: #c3cdd6;
+  max-width: 43ch;
+  margin: 0;
+}
+.participation-problem h3 { color: #e8bbb0; }
+.participation-problem::before { background: #e8bbb0 !important; }
+.reviewer-incentive h3 { color: #c3bdff; }
+.reviewer-incentive::before { background: #c3bdff !important; }
+.incentive-diagram { display: block; width: 100%; height: 160px; margin-top: 10px; overflow: visible; }
+.incentive-diagram text { fill: #c3cdd6; font-size: 14px; font-family: inherit; }
+.person-backdrop { fill: #1c303b; stroke: #49616d; stroke-width: 1; }
+.human-outline { fill: none; stroke: #c6e1dc; stroke-width: 1.5; stroke-linecap: round; }
+.incentive-flow { fill: none; stroke-width: 1.7; stroke-dasharray: 7 6; animation: incentive-flow 1.4s linear var(--flow-delay, 0s) infinite; }
+.incoming-flow { stroke: var(--mint); }
+.outgoing-flow { stroke: #b8b2ff; }
+.feedback-recipient .person-backdrop { stroke: var(--mint); animation: feedback-pulse 2s ease-in-out infinite; }
+.review-source .person-backdrop { stroke: #b8b2ff; }
+.problem-diagram { height: 210px; }
+.nonparticipant .human-outline { stroke: #e8bbb0; }
+.nonparticipant text { fill: #e8bbb0; }
+.incentive-diagram .incoming-label { fill: var(--mint); font-size: 13px; }
+.missing-review { fill: none; stroke: #e8bbb0; stroke-width: 1.5; stroke-dasharray: 4 5; }
+.missing-cross { stroke: #e8bbb0; stroke-width: 2.5; stroke-linecap: round; animation: missing-review-pulse 2s ease-in-out infinite; }
+.incentive-diagram .missing-label { fill: #e8bbb0; font-size: 14px; }
+@keyframes incentive-flow { to { stroke-dashoffset: -39; } }
+@keyframes feedback-pulse { 50% { fill: #2c4a49; stroke-width: 2; } }
+@keyframes missing-review-pulse { 50% { opacity: .35; } }
+.reward-paper { fill: none; stroke: #b8b2ff; stroke-width: 1.4; stroke-linejoin: round; }
+.review-complete { fill: none; stroke: var(--mint); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; animation: review-confirm 6s ease var(--reward-delay) infinite both; }
+.reward-link { fill: none; stroke: #e6c398; stroke-width: 1.6; stroke-dasharray: 5 5; animation: reward-handoff 6s linear var(--reward-delay) infinite both; }
+.reward-token { transform-box: fill-box; transform-origin: center; animation: reward-earned 6s ease var(--reward-delay) infinite both; }
+.reward-token circle { fill: #3b3225; stroke: #e6c398; stroke-width: 1.5; }
+.reward-token > path { fill: #e6c398; }
+.reward-token text { fill: #e6c398; }
+@keyframes review-confirm { 0%, 10%, 100% { opacity: 0; } 15%, 85% { opacity: 1; } }
+@keyframes reward-handoff { 0%, 20%, 100% { opacity: .15; stroke-dashoffset: 0; } 30%, 85% { opacity: 1; stroke-dashoffset: -30; } }
+@keyframes reward-earned { 0%, 25%, 100% { opacity: 0; transform: translateX(-12px); } 35%, 85% { opacity: 1; transform: translateX(0); } }
+@media (max-height: 850px) and (min-width: 701px) {
+  .incentive-diagram { height: 115px; margin-top: 6px; }
+  .problem-diagram { height: 155px; }
+  .incentive-diagram text { font-size: 18px; }
+  .problem-diagram text { font-size: 19px; }
+  .incentive-points { gap: 14px; }
+  .incentive-column h2 { margin-bottom: 14px; }
+  .incentive-points li { padding-bottom: 0; }
+  .incentives-slide .incentive-columns { margin-top: 14px; }
+}
+@media (max-width: 700px) {
+  .incentives-slide .incentive-columns { grid-template-columns: 1fr; gap: 30px; margin-top: 20px; }
+  .incentive-column { padding: 0; }
+  .incentive-column h2 { margin-bottom: 22px; }
+  .incentive-points { grid-template-rows: auto; gap: 22px; }
+}
