@@ -1,0 +1,48 @@
+/* A shared team-bonus gate controlled by each member's review completion. */
+.condition-columns { display: grid; grid-template-columns: .8fr 1.2fr; gap: 4vw; align-items: center; margin-top: 28px; }
+.condition-copy h2 { font-size: clamp(1.5rem, 2.2vw, 2.5rem); line-height: 1.25; font-weight: 500; letter-spacing: -.025em; margin: 0 0 24px; }
+.condition-copy > p { color: #c3cdd6; font-size: 1.1rem; line-height: 1.65; margin: 0; }
+.condition-copy > p > strong { color: #e8bbb0; font-weight: 600; }
+.condition-rule { display: flex; flex-direction: column; gap: 8px; padding: 18px 22px; border-left: 3px solid #c3bdff; background: #c3bdff09; margin: 28px 0; }
+.condition-rule span { color: #c3cdd6; font-size: 1rem; }
+.condition-rule strong { color: #c3bdff; font-size: 1.8rem; font-weight: 500; }
+.condition-meme { position: relative; width: 100%; max-width: 360px; margin: 18px 0 0; overflow: hidden; border: 1px solid #63748b; border-radius: 10px; }
+.condition-meme img { display: block; width: 100%; height: auto; }
+.condition-meme figcaption { position: absolute; right: 12px; bottom: 8px; color: #fff; font-family: Impact, 'Arial Black', system-ui, sans-serif; font-size: clamp(1.8rem, 3vw, 3rem); font-weight: 900; line-height: 1; letter-spacing: .02em; -webkit-text-stroke: 1px #111b28; text-shadow: 2px 2px 0 #111b28, -1px -1px 0 #111b28; }
+.condition-meme-source { display: inline-block; margin-top: 6px; font-size: .75rem; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.condition-copy .condition-context { font-size: 1rem; color: var(--muted); }
+.condition-demo { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.condition-demo-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 24px; }
+.condition-demo-heading h2 { font-size: 1rem; font-weight: 600; margin: 0; }
+.condition-demo-heading > span { font-size: .85rem; color: var(--muted); }
+.condition-members { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.condition-member { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px 8px; border: 1px solid #4c6c65; border-radius: 10px; background: #20353b; transition: background .3s, border-color .3s; }
+.condition-member.member-incomplete { border-color: #a17b73; background: #392e33; }
+.condition-member-icon { width: 30px; height: 34px; fill: none; stroke: var(--mint); stroke-width: 1.5; stroke-linecap: round; }
+.member-incomplete .condition-member-icon { stroke: #e8bbb0; }
+.condition-member label { font-size: .9rem; font-weight: 600; }
+.condition-member output { font-size: 1.4rem; color: var(--mint); font-variant-numeric: tabular-nums; }
+.member-incomplete output { color: #e8bbb0; }
+.condition-review-dots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.condition-review-dots i { display: block; width: 12px; height: 7px; border: 1px solid #8b6963; border-radius: 2px; background: #614642; }
+.condition-review-dots i.review-completed { background: var(--mint); border-color: var(--mint); }
+.condition-member input { width: 100%; max-width: 110px; margin: 0; accent-color: #b0efd9; }
+.condition-member input:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+.member-bonus-state { font-size: .8rem; line-height: 1.35; color: #e8bbb0; text-align: center; }
+.condition-connector { height: 32px; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 5%; border-bottom: 1px solid #617281; }
+.condition-connector span { border-left: 1px solid #617281; justify-self: center; height: 100%; }
+.condition-outcome { text-align: center; border: 1px solid #8e6b66; border-radius: 10px; background: #382e33; padding: 20px 16px; margin: 16px 0 20px; transition: background .4s, border-color .4s; position: relative; }
+.condition-outcome::before { content: ''; position: absolute; width: 1px; height: 17px; top: -17px; left: 50%; background: #617281; }
+.condition-outcome-label { font-size: .75rem; letter-spacing: .14em; color: #c4b2ae; }
+.condition-outcome > strong { display: block; color: #e8bbb0; font-size: clamp(1.2rem, 1.9vw, 2rem); font-weight: 500; margin: 10px 0; }
+.condition-outcome > p { color: #d3c7c6; font-size: .95rem; line-height: 1.5; margin: 0; }
+.condition-outcome.team-eligible { background: #203b37; border-color: #6a9c8c; }
+.team-eligible > strong { color: var(--mint); }
+.team-eligible > p, .team-eligible .condition-outcome-label { color: #bfd7cc; }
+.condition-demo:has(.team-eligible) .member-bonus-state { color: var(--mint); }
+.condition-demo-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.condition-demo-controls button { background: transparent; border: 1px solid #536578; border-radius: 7px; padding: 8px 12px; font-size: .85rem; }
+.condition-demo-controls button:hover { border-color: var(--mint); }
+.condition-interaction-hint { font-size: .85rem; color: var(--muted); text-align: center; margin: 15px 0 0; line-height: 1.5; }
+@media (max-width: 1050px) { .condition-columns { gap: 3vw; grid-template-columns: .75fr 1.25fr; } .condition-demo { padding: 16px; } .condition-members { gap: 7px; } .condition-member { gap: 10px; } .condition-member label { font-size: .8rem; } }
+@media (max-width: 700px) { .condition-columns { grid-template-columns: 1fr; gap: 28px; } .condition-demo { padding: 14px; } .condition-members { grid-template-columns: repeat(2, 1fr); gap: 12px; } .condition-connector { grid-template-columns: repeat(2, 1fr); } .condition-connector span:nth-child(n+3) { display: none; } }

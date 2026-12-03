@@ -37,6 +37,12 @@ After the presentation, select **Unpublish site** in Pages settings to remove th
 | `slides/slide-04.css` | Full-width perspective classroom, desks, seated reviewers, presenting team, and animated feedback. |
 | `slides/slide-05.js` | **Mock Peer Review Requirements**: review fields, individual/group incentives, and an interactive completion and rating-average example. |
 | `slides/slide-05.css` | Two content columns above a full-width simulation for slide 5. |
+| `slides/slide-06.js` | **Bonus Points for Group Project**: nine teams across two presentation days, a bonus review exercise, and an eight-team review animation. |
+| `slides/slide-06.css` | Project schedule, attendance message, review/feedback animation, and bonus-point display. |
+| `assets/plot-twist-dog.gif` | Local animated copy of the dog reaction GIF used in slide 6's teaser; [source](https://tenor.com/view/bellebows-tiktok-dog-funny-silly-gif-26293491). |
+| `slides/slide-07.js` | **Plot Twist Condition**: a team-bonus eligibility example where every member must complete eight reviews. |
+| `slides/slide-07.css` | Member review counts and the shared team-bonus outcome. |
+| `assets/pikachu-what.gif` | Animated screaming Pikachu reaction on slide 7, with a “WHAT?!!!” caption; [source](https://tenor.com/view/pikachu-screaming-shocked-face-gif-22673779). |
 | `slides/manifest.js` | Slide order, titles, script paths, and optional stylesheet paths. |
 | `index.html` | Shared header, slide container, and navigation. |
 | `app.js` | Slide loading, lifecycle, keyboard controls, and fullscreen. |
@@ -49,12 +55,14 @@ To add a slide, create its file and add one entry to `slides/manifest.js`. The m
 ## Presentation controls
 
 - Previous/next buttons, Left/Right arrows, or Page Up/Page Down navigate.
-- The slide menu and `#slide-1` through `#slide-5` links provide direct access.
+- The slide menu and `#slide-1` through `#slide-7` links provide direct access.
 - **F** toggles fullscreen, subject to browser permissions.
 - On slide 2: **Pause / Play**, **Next step**, and **Reset / replay** control the animation. **R** also resets it.
 - The visual keeps one row per artifact so its progress is visible across all four stages.
 - On slide 3, all four diagrams animate continuously with no pause control. The incentive diagram pairs each completed review with a reward token, using staggered checkmarks followed by rewards; no point value is assigned. The shared reduced-motion setting still applies.
 - On slide 4, a full-width classroom scene fills the space beneath the title, with a projection screen, presenters, seated reviewers, desks, laptops, and a central aisle. The presenting team rotates every 4.8 seconds. Select a team to show its presentation immediately. Audience members write reviews and send feedback to the presenting team; there is no artifact submission stage. People are illustrative, not actual team membership counts. Reduced-motion preferences disable automatic rotation; team selection still works. Leaving the slide clears its timer.
+- On slide 6, the left column states that nine teams present over two days (four or five teams per day), and completing peer review earns bonus points. A mint-and-purple “plot twist” callout in that same column teases the condition on slide 7. The existing eight-team review/feedback animation remains on the right. Replay and **R** restart it; background tabs suspend it and leaving the slide clears its timer. Reduced motion shows the completed illustration without autoplay.
+- Slide 7 introduces the group-project condition: if any member does not complete all eight reviews, no member receives the team bonus. An illustrative four-member team alternates between one incomplete member and everyone complete. Sliders and scenario buttons stop autoplay so the chosen example stays visible; Replay demo or **R** restarts it. The example demonstrates eligibility, not a new points formula or an additional individual-points penalty. Reduced motion leaves the example still and interactive. Background tabs suspend autoplay, and leaving the slide clears its timer.
 
 ## Peer-review illustration
 
