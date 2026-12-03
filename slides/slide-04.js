@@ -42,7 +42,7 @@
   window.PresentationSlides['case-study'] = {
     html: `
       <section class="slide content-slide case-study-slide" aria-labelledby="slide-title">
-        <header class="slide-heading"><h1 id="slide-title">Peer review for case study task</h1></header>
+        <header class="slide-heading"><h1 id="slide-title">Mock Peer Review for Case Study</h1></header>
         <div class="classroom-stage" aria-label="Animated classroom presentation and peer feedback">
           <div class="classroom-toolbar">
             <span class="small-label">PRESENTING</span>

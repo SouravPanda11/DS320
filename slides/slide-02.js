@@ -3,7 +3,7 @@
 window.PresentationSlides['peer-review'] = {
   html: `
     <section class="slide content-slide peer-review-slide" aria-labelledby="slide-title">
-      <header class="slide-heading"><h1 id="slide-title">How peer review works</h1></header>
+      <header class="slide-heading"><h1 id="slide-title">How Peer Review Works</h1></header>
       <div class="review-panel">
         <div class="workflow-scroll" tabindex="0" role="region" aria-label="Four-column peer review workflow; scroll horizontally on smaller screens">
           <div class="workflow" role="table" aria-label="Five artifacts progressing through submission, distribution, review, and feedback">

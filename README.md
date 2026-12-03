@@ -29,13 +29,13 @@ After the presentation, select **Unpublish site** in Pages settings to remove th
 | File | Purpose |
 | --- | --- |
 | `slides/slide-01.js` | Centered **Mock Peer Review** opening slide. |
-| `slides/slide-02.js` | **How peer review works**: content, figure, and animation logic. |
+| `slides/slide-02.js` | **How Peer Review Works**: content, figure, and animation logic. |
 | `slides/slide-02.css` | Styles specific to the peer-review animation. |
-| `slides/slide-03.js` | **Peer review incentives**: incoming author feedback, outgoing reviewer feedback, a five-person nonparticipation example, and rewards following completed reviews. |
+| `slides/slide-03.js` | **Peer Review Incentives**: incoming author feedback, outgoing reviewer feedback, a five-person nonparticipation example, and rewards following completed reviews. |
 | `slides/slide-03.css` | Two-column discussion layout for the incentives slide. |
-| `slides/slide-04.js` | **Peer review for case study task**: Google, Amazon, and Palantir take turns presenting while members of the other teams provide feedback. |
+| `slides/slide-04.js` | **Mock Peer Review for Case Study**: Google, Amazon, and Palantir take turns presenting while members of the other teams provide feedback. |
 | `slides/slide-04.css` | Full-width perspective classroom, desks, seated reviewers, presenting team, and animated feedback. |
-| `slides/slide-05.js` | **Mock peer review requirements**: review fields, individual/group incentives, and an interactive completion and rating-average example. |
+| `slides/slide-05.js` | **Mock Peer Review Requirements**: review fields, individual/group incentives, and an interactive completion and rating-average example. |
 | `slides/slide-05.css` | Two content columns above a full-width simulation for slide 5. |
 | `slides/manifest.js` | Slide order, titles, script paths, and optional stylesheet paths. |
 | `index.html` | Shared header, slide container, and navigation. |

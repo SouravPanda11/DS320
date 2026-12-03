@@ -48,7 +48,7 @@
 window.PresentationSlides.incentives = {
   html: `
     <section class="slide content-slide incentives-slide" aria-labelledby="slide-title">
-      <header class="slide-heading"><h1 id="slide-title">Peer review incentives</h1></header>
+      <header class="slide-heading"><h1 id="slide-title">Peer Review Incentives</h1></header>
       <div class="slide-columns incentive-columns">
         <section class="incentive-column" aria-labelledby="benefits-title">
           <h2 id="benefits-title">What participants gain</h2>

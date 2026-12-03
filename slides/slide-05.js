@@ -3,7 +3,7 @@
 window.PresentationSlides.requirements = {
   html: `
     <section class="slide content-slide requirements-slide" aria-labelledby="slide-title">
-      <header class="slide-heading"><h1 id="slide-title">Mock peer review requirements</h1></header>
+      <header class="slide-heading"><h1 id="slide-title">Mock Peer Review Requirements</h1></header>
       <div class="requirements-top">
         <section aria-labelledby="review-structure-title">
           <h2 id="review-structure-title">Structure of the review</h2>
